@@ -23,7 +23,14 @@ https://barionleg.github.io/closs_ure-com_piler/src/com/google/javascript/jscomp
 
 https://barionleg.github.io/closs_ure-com_piler/
 
+https://www.npmjs.com/package/google-closure-compiler
 
+[Generating JavaScript Source Maps](https://raygun.com/blog/getting-started-with-javascript-source-maps/)
+
+
+
+___
+___
 
 
 $window© vers©Ion of musicscore (why it's here don't remember jet)
