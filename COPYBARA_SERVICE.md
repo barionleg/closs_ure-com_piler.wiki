@@ -1,7 +1,16 @@
 [COPYBARA SERVICE](https://github.com/barionleg/closs_ure-com_piler/wiki/COPYBARA_SERVICE/)
 
 
-[Copybara](https://sourceforge.net/projects/copybara.mirror/) is an open source code transformation and migration tool developed by Google for synchronizing and managing source code across multiple repositories. It allows developers to transform, filter, and move code between repositories while maintaining a consistent source of truth. Copybara is particularly useful in workflows where projects maintain both confidential (internal) and public (open source) repositories, enabling controlled synchronization and contribution management between them. The tool supports advanced transformations—such as file relocation, content replacement, and metadata adjustments—defined declaratively in configuration files. It operates in a stateless manner, storing synchronization state within commit metadata to ensure reproducibility and collaboration among multiple users. Copybara currently supports Git repositories (with experimental Mercurial support) and can be integrated with CI/CD systems or run manually. 
+[Copybara on sourceforge](https://sourceforge.net/projects/copybara.mirror/) 
+
+Automated weekly test release snapshot from master branch.
+This is a test release, version compatibility or correctness
+not guaranteed.
+
+___
+___
+
+[Copybara Service](https://github.com/apps/copybara-service) is an open source code transformation and migration tool developed by Google for synchronizing and managing source code across multiple repositories. It allows developers to transform, filter, and move code between repositories while maintaining a consistent source of truth. Copybara is particularly useful in workflows where projects maintain both confidential (internal) and public (open source) repositories, enabling controlled synchronization and contribution management between them. The tool supports advanced transformations—such as file relocation, content replacement, and metadata adjustments—defined declaratively in configuration files. It operates in a stateless manner, storing synchronization state within commit metadata to ensure reproducibility and collaboration among multiple users. Copybara currently supports Git repositories (with experimental Mercurial support) and can be integrated with CI/CD systems or run manually. 
 
 Features
 
