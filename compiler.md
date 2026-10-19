@@ -20,6 +20,7 @@ message on cmd.exe
 
 <img width="622" height="382" alt="image" src="https://github.com/user-attachments/assets/9f3f6021-3625-4f25-a08d-ba108ae9d234" />
 
+[Подпрограммы потокового ввода-вывода data input from stdin ](https://learn.microsoft.com/ru-ru/cpp/c-runtime-library/stream-i-o?view=msvc-170)
 
 lokalt:  C:\Users\**\AppData\Roaming\npm\node_modules\google-closure-compiler
 
