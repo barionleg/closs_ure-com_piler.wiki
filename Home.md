@@ -1,6 +1,11 @@
 [Welcome to the closs_ure-com_piler wiki!](https://github.com/barionleg/closs_ure-com_piler/wiki/Home/)
 
+[barionleg_closs_ure-com_piler](https://github.com/barionleg/closs_ure-com_piler/wiki/compiler/)
 
+
+[remove-numbers.js to remove-numbers.min.js](https://github.com/barionleg/remove-numbers-from-text-tool/wiki) on https://github.com/barionleg/remove-numbers-from-text-tool/wiki
+
+<img width="1331" height="383" alt="image" src="https://github.com/user-attachments/assets/76d91534-a172-4f7f-9c7d-3d6c1b23cfc0" />
 
 https://web.dev/articles/source-maps
 
