@@ -22,6 +22,11 @@ message on cmd.exe
 
 [Подпрограммы потокового ввода-вывода data input from stdin ](https://learn.microsoft.com/ru-ru/cpp/c-runtime-library/stream-i-o?view=msvc-170)
 
+[ввода из стандартного потока windows](https://www.google.com/search?q=%D0%B2%D0%B2%D0%BE%D0%B4%D0%B0+%D0%B8%D0%B7+%D1%81%D1%82%D0%B0%D0%BD%D0%B4%D0%B0%D1%80%D1%82%D0%BD%D0%BE%D0%B3%D0%BE+%D0%BF%D0%BE%D1%82%D0%BE%D0%BA%D0%B0+windows&sca_esv=477d0fc8f5dc8163&udm=14&sxsrf=APpeQnv0xOjIGWpxhH1tC-wyNnuamKmApw%3A1792411240512&ei=aAbWaqStHo2JkdUPy9bf-QE&biw=1280&bih=591&ved=2ahUKEwikgaCahMaXAxWNRKQEHUvrNx8Q4dUDegQIBhAM&uact=5&oq=%D0%B2%D0%B2%D0%BE%D0%B4%D0%B0+%D0%B8%D0%B7+%D1%81%D1%82%D0%B0%D0%BD%D0%B4%D0%B0%D1%80%D1%82%D0%BD%D0%BE%D0%B3%D0%BE+%D0%BF%D0%BE%D1%82%D0%BE%D0%BA%D0%B0+windows&gs_lp=Ehlnd3Mtd2l6LW1vZGVsZXNzLXdlYi1vbmx5Ij3QstCy0L7QtNCwINC40Lcg0YHRgtCw0L3QtNCw0YDRgtC90L7Qs9C-INC_0L7RgtC-0LrQsCB3aW5kb3dzMgUQIRigATIFECEYoAFIoSxQug1Y_SdwAXgBkAEAmAGbAaAB8waqAQM2LjO4AQPIAQD4AQGYAgqgAukHwgIKEAAYRxjWBBiwA8ICCRAhGAoYoAEYKsICBxAhGAoYoAGYAwCIBgGQBgKSBwM0LjagB5EwsgcDMy42uAffB8IHBTItOC4yyAc8gAgB&sclient=gws-wiz-modeless-web-only)
+
+___
+___
+
 lokalt:  C:\Users\**\AppData\Roaming\npm\node_modules\google-closure-compiler
 
 to run here: C:\Dell\remove-numbers-from-text-tool-gh-pages
