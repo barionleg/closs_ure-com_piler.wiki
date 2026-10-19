@@ -1,5 +1,10 @@
 https://developers.google.com/closure/compiler?hl=ru
 
+[remove-numbers.js to remove-numbers.min.js](https://github.com/barionleg/remove-numbers-from-text-tool/wiki) on https://github.com/barionleg/remove-numbers-from-text-tool/wiki
+
+<img width="1331" height="383" alt="image" src="https://github.com/user-attachments/assets/76d91534-a172-4f7f-9c7d-3d6c1b23cfc0" />
+
+
 [Как использовать карты исходного кода JavaScript (.map-файлы)? ](https://stackoverflow.com/questions/21719562/how-can-i-use-javascript-source-maps-map-files)
 [How can I use JavaScript source maps (.map files)?](https://stackoverflow.com/questions/21719562/how-can-i-use-javascript-source-maps-map-files)
 
