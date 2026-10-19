@@ -1,5 +1,8 @@
 [Welcome to the closs_ure-com_piler wiki!](https://github.com/barionleg/closs_ure-com_piler/wiki/Home/)
 
+[<img width="921" height="338" alt="image" src="https://github.com/user-attachments/assets/9e416bfe-4428-4849-a488-198401843e07" />
+](https://developer.chrome.com/blog/sourcemaps?authuser=7)
+
 [convert .js to source map .js.map](https://www.google.com/search?q=convert+.js+to+source+map+.js.map&sca_esv=25c28507a6789148&udm=14&sxsrf=APpeQnu4ltJwIKKKp0JDYYbLX_83gOhehA%3A1792404819456&ei=U-3Var2wG-askdUP9b-CmAc&biw=1280&bih=591&ved=2ahUKEwj9pbqk7MWXAxVmVqQEHfWfAHMQ4dUDegQIBhAM&uact=5&oq=convert+.js+to+source+map+.js.map&gs_lp=Ehlnd3Mtd2l6LW1vZGVsZXNzLXdlYi1vbmx5IiFjb252ZXJ0IC5qcyB0byBzb3VyY2UgbWFwIC5qcy5tYXAyBRAhGKABSN-7AVAAWL-3AXAAeACQAQCYAYsBoAGnDqoBBDIzLjK4AQPIAQD4AQH4AQKYAhmgAu8PwgIGEAAYBxgewgIFEAAYgATCAggQABgHGB4YCsICBhAAGBYYHsICBRAAGO8FwgIIEAAYiQUYogTCAgcQIRgKGKABwgIEECEYFZgDAJIHBDIzLjKgB6l1sgcEMjMuMrgH7w_CBwgwLjYuMTIuN8gHhQGACAE&sclient=gws-wiz-modeless-web-only)
 
 more info here:  [barionleg_closs_ure-com_piler](https://github.com/barionleg/closs_ure-com_piler/wiki/compiler/)
