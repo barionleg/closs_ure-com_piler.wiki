@@ -2,6 +2,8 @@
 
 localt:  "C:\Users\**\AppData\Roaming\npm\node_modules\google-closure-compiler"
 
+https://developer.chrome.com/blog/sourcemaps
+
 
 [<img width="921" height="338" alt="image" src="https://github.com/user-attachments/assets/9e416bfe-4428-4849-a488-198401843e07" />
 ](https://developer.chrome.com/blog/sourcemaps?authuser=7)
